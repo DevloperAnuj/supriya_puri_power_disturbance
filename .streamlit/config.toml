@@ -1,0 +1,8 @@
+[server]
+# Switches file watcher from watchdog to poll, preventing the harmless
+# "torch.classes __path__._path" warning that fires every time Streamlit
+# inspects PyTorch's C++ extension modules.
+fileWatcherType = "poll"
+
+[browser]
+gatherUsageStats = false

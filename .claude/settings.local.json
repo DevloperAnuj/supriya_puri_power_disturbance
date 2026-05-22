@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python python_modules/generate_dummy_model.py)"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "architecture": "PQConvNet-1D-CNN",
+  "input_shape": [
+    1,
+    2000
+  ],
+  "n_classes": 6,
+  "classes": [
+    "Normal",
+    "Voltage Sag",
+    "Voltage Swell",
+    "Harmonic Distortion",
+    "Transient",
+    "Voltage Flicker"
+  ],
+  "epochs": 40,
+  "batch_size": 64,
+  "lr": 0.001,
+  "n_params": 576422,
+  "best_val_acc": 0.9989583333333333,
+  "normalisation": "per-sample peak normalisation to [-1, 1]"
+}
