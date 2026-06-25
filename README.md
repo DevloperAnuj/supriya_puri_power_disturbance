@@ -2,7 +2,7 @@
 
 **Thesis:** A Robust Classification Approach for Detection of Power Disturbances for Efficient Monitoring of Microgrid Systems
 
-**Candidate:** Supriya | **Supervisor:** — | **Domain:** Power Systems, Machine Learning, Deep Learning
+**Candidate:** Supriya Puri | **Supervisor:** — | **Domain:** Power Systems, Machine Learning, Deep Learning
 
 ---
 
@@ -210,7 +210,15 @@ source .venv/Scripts/activate
 .venv\Scripts\activate.bat
 ```
 
-### 2. Train both models (first run only)
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+> Run this with the **same interpreter** you launch the app with (the activated `.venv`). A `ModuleNotFoundError` (e.g. `No module named 'fpdf'`) usually means the app was started with a different Python than the one the packages were installed into.
+
+### 3. Train both models (first run only)
 
 ```bash
 # RF Pipeline — Objectives 2 + 3
@@ -220,7 +228,7 @@ python python_modules/generate_dummy_model.py
 python python_modules/train_cnn.py
 ```
 
-### 3. Launch the app
+### 4. Launch the app
 
 ```bash
 streamlit run main_app.py
